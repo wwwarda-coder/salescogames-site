@@ -1,0 +1,55 @@
+/* SalesCo Games · Gece teması (DESIGN.md v1.0). Gizlilik sayfası Gökyüzü temasını ek stil olarak kullanır. */
+:root{
+  color-scheme:dark;
+  --bg:#0c0d33;--bg2:#16224a;--ink:#ffffff;--mute:#c3c7f2;--edge:#6f7fc4;--edge-soft:#26325c;
+  --accent:#ffbe2e;--on-accent:#3a1d00;--link:#f5b83d;--gold-light:#ffe08a;--lead:#07081f;
+  --yakut:#e8344e;--kehribar:#ffc928;--safir:#2e7bff;--isik:#fff7dc;
+  --font-display:"Baloo 2",system-ui,sans-serif;--font-body:"Nunito Sans",system-ui,sans-serif;
+  --r-sm:12px;--r-md:18px;--r-lg:22px;
+  --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-6:24px;--space-8:32px;--space-10:40px;--space-16:64px;
+}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip;touch-action:manipulation;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--font-body);overflow-x:clip}
+a{color:var(--link);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,5vw,48px)}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,6.4vw,68px);line-height:1.04}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.1;margin-bottom:var(--space-4)}
+h3{font-size:20px;line-height:1.2;margin-bottom:var(--space-2)}
+p{margin:0 0 var(--space-4);text-wrap:pretty;max-width:70ch}
+.lead{font-size:19px;color:var(--mute)}
+.brand{display:inline-flex;align-items:center;min-height:44px;font:600 20px/1 var(--font-display);color:var(--ink);text-decoration:none;letter-spacing:.2px}
+.brand{gap:.3em}.brand b{font-weight:600;color:var(--gold-light)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--accent);color:var(--on-accent);padding:var(--space-2) var(--space-4);border-radius:var(--r-sm);z-index:10}
+.skip:focus{left:8px}
+header.top{border-bottom:1px solid var(--edge-soft)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);min-height:64px;flex-wrap:wrap}
+nav{display:flex;gap:var(--space-2);flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:12px 14px;border-radius:var(--r-sm);min-height:44px;display:inline-flex;align-items:center;transition:color .15s ease}
+nav a:hover,nav a[aria-current=page]{color:var(--gold-light)}
+nav a[aria-current=page]{text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--link)}
+.hero{padding:var(--space-16) 0}
+.hero p{margin-top:var(--space-6)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 var(--space-6);border-radius:var(--r-sm);font:600 16px var(--font-body);text-decoration:none;transition:filter .15s ease,border-color .15s ease}
+.btn:active{transform:translateY(1px)}
+.btn-main{background:var(--accent);color:var(--on-accent)}
+.btn-main:hover{filter:brightness(1.08)}
+.btn-line{border:2px solid var(--edge);color:var(--ink);min-height:48px}
+.btn-line:hover{border-color:var(--link)}
+.btn[aria-disabled=true]{background:#3a4568;color:var(--mute);pointer-events:none;border:0}
+.row{display:flex;gap:var(--space-3);flex-wrap:wrap;margin-top:var(--space-6)}
+.band{background:var(--bg2);padding:var(--space-16) 0}
+section.s{padding:var(--space-16) 0}
+.grid{display:grid;gap:var(--space-6);grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.card{background:var(--bg);border-radius:var(--r-md);padding:var(--space-6)}
+.band .card{background:var(--bg)}
+.tag{display:inline-block;font-size:14px;font-weight:600;color:var(--gold-light);border:2px solid var(--edge);border-radius:var(--r-sm);padding:2px 10px;margin-bottom:var(--space-3)}
+.glyph{width:84px;height:84px;margin-bottom:var(--space-4);display:block}
+footer{border-top:1px solid var(--edge-soft);padding:var(--space-8) 0;color:var(--mute);font-size:14px}
+footer p{max-width:none;margin:0 0 var(--space-2)}
+footer a{color:var(--mute)}
+dl{margin:0}dt{font-weight:600;margin-top:var(--space-4)}dd{margin:0;color:var(--mute)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
