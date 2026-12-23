@@ -1,7 +1,7 @@
 # SalesCo Games stüdyo sitesi
 
 Bağımlılıksız statik site (HTML + CSS). Node gerekmez.
-Sayfalar: `index.html` (ana sayfa), `iletisim.html`, `gizlilik.html` (Vitray politikası, metin aynen).
+Sayfalar: `index.html` (ana sayfa), `iletisim.html`, `gizlilik.html` (Glasslume politikası, metin aynen).
 Tasarım: SalesCo Games DESIGN.md (Gece teması; gizlilik sayfası Gökyüzü). Yayın adresi: https://www.salescogames.com
 
 ## 1. Bilgisayarında aç (PowerShell, Python ile)
@@ -59,4 +59,4 @@ Claude bu klasörü `Masaüstü\SalesCo Games\Web-Sitesi` altına yazar. El ile 
 ## Notlar
 - Google Play düğmesi "Yakında" ve pasif. Oyun yayınlanınca `index.html` içindeki `aria-disabled` düğmesini mağaza adresiyle değiştir.
 - itch.io bağlantısı `vitray-test` sayfasına gider (kısıtlı/şifreli olabilir); herkese açılana kadar kaldırmayı düşün.
-- Gizlilik metni, Vitray sürümü reklam eklenince (AdMob) güncellenmelidir.
+- Gizlilik metni, Glasslume sürümü reklam eklenince (AdMob) güncellenmelidir.
