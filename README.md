@@ -50,7 +50,7 @@ Play Console geliştirici hesabı ve mağaza sayfası "web sitesi" alanı bir ad
 - Alan adı olmadan: GitHub Pages adresi (`https://wwwarda-coder.github.io/salescogames-site/`) bu alana yazılabilir. Gizlilik politikası adresi olarak `.../gizlilik.html` kullanılır.
 - Alan adı sonrası: `https://www.salescogames.com` ve `https://www.salescogames.com/gizlilik.html`.
 - Mülkiyet kanıtı istenirse (Search Console): `www.salescogames.com` için "URL öneki" yöntemi, HTML etiketi `<meta name="google-site-verification" ...>` verir; `index.html` içindeki `<head>` bölümüne ekle, yeniden yayınla, Doğrula'ya bas. Alan adı sahibiysen DNS TXT kaydı da çalışır.
-- Gizlilik politikası şirketin ve iletişimin adını içerir (hazır: Salesco Danışmanlık Gıda Ltd. Şti., finans@salesco.com.tr).
+- Gizlilik politikası şirketin ve iletişimin adını içerir (hazır: Salesco Danışmanlık Gıda Ltd. Şti., info@salescogames.com).
 
 ## 5. Masaüstüne koyma
 
