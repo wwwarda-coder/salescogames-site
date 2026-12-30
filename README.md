@@ -2,7 +2,7 @@
 
 Bağımlılıksız statik site (HTML + CSS). Node gerekmez.
 Sayfalar: `index.html` (ana sayfa), `iletisim.html`, `gizlilik.html` (Glasslume politikası, metin aynen).
-Tasarım: SalesCo Games DESIGN.md (Gece teması; gizlilik sayfası Gökyüzü). Yayın adresi: https://www.salescogames.com
+Tasarım: Prizma teması (turkuaz-lavanta-mor gradyan, buzlu cam, kristal vurgular; Glasslume 1.1.6 görünümü). Gizlilik sayfaları aynı başlık bandını kullanır. Yayın adresi: https://www.salescogames.com
 
 ## 1. Bilgisayarında aç (PowerShell, Python ile)
 
