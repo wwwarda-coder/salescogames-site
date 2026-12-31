@@ -10,34 +10,34 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 /* (kaynak: Hallmark)  · redesign: polish · genre: modern-minimal · theme: none (Glasslume mavisi ve Baloo 2, mevcut sayfa) · hero: plain title band · posture: restrained · nav: two language anchors · footer: none, contact section closes the policy · copy: verbatim · v2.0.0 */
 /* Unslop · polish (15 Ara 2026): 800/700 ağırlıklar 600, başlıktaki dekoratif gölge kalktı, metin aynı */
 /* (kaynak: Hallmark)  · pre-emit critique: P3 H4 E5 S4 R5 V3 · weakest: P, a policy argues nothing; the one-line summary box leads so a reader gets the answer before the detail */
 :root{
   color-scheme:light dark;
-  --bg:light-dark(#ffffff,#0b0f22);--ink:light-dark(#11225a,#e9eefc);--mute:light-dark(#3c5c92,#a9b6dd);
-  --key-bg:light-dark(#eef7ff,#121a3a);--sky:#1d5fa8;--on-sky:#e3efff;--title-ink:#f6f9ff;
+  --bg:light-dark(#ffffff,#0b0f22);--ink:light-dark(#0f1a45,#e9eefc);--mute:light-dark(#1b2a64,#a9b6dd);
+  --key-bg:light-dark(#eef0ff,#121a3a);--on-sky:light-dark(#1b2a64,#d5def5);--title-ink:light-dark(#0f1a45,#ffffff);--edge:light-dark(rgba(255,255,255,.7),rgba(255,255,255,.2));
   --focus:var(--ink);
-  --font-display:"Baloo 2",sans-serif;--font-body:"Nunito Sans",system-ui,sans-serif;
+  --font-display:"Plus Jakarta Sans",Inter,sans-serif;--font-body:Inter,system-ui,sans-serif;
   --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-6:24px;--space-8:32px;--space-10:40px;--space-14:56px;
 }
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{overflow-x:clip;touch-action:manipulation}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--font-body);overflow-x:clip}
-header{background:var(--sky);color:var(--title-ink);padding:var(--space-10) var(--space-4) var(--space-8)}
+header{background:linear-gradient(160deg,light-dark(#9ce3f2,#1d3b6e) 0%,light-dark(#8ea4ec,#2a2f78) 55%,light-dark(#b56ee8,#4a2a8a) 100%);border-bottom:1.5px solid var(--edge);color:var(--title-ink);padding:var(--space-10) var(--space-4) var(--space-8)}
 header div,main{max-width:760px;margin:0 auto}
 header div{padding:0 var(--space-4)}
 h1,h2,h3{text-wrap:balance;overflow-wrap:break-word;min-width:0}
-h1{font:600 44px/1.05 var(--font-display);margin:0 0 var(--space-2);color:var(--title-ink)}
+h1{font:800 44px/1.05 var(--font-display);margin:0 0 var(--space-2);color:var(--title-ink)}
 header p{margin:0;font-weight:600;color:var(--on-sky)}
 main{padding:var(--space-6) var(--space-4) var(--space-14)}
 main p{max-width:68ch}
-h2{font:600 26px/1.15 var(--font-display);margin:var(--space-10) 0 var(--space-2)}
-h3{font:600 20px/1.2 var(--font-display);margin:var(--space-6) 0 var(--space-1)}
-.key{background:var(--key-bg);border-radius:14px;padding:var(--space-4);font-weight:600}
+h2{font:800 26px/1.15 var(--font-display);margin:var(--space-10) 0 var(--space-2)}
+h3{font:800 20px/1.2 var(--font-display);margin:var(--space-6) 0 var(--space-1)}
+.key{background:var(--key-bg);border:1.5px solid color-mix(in srgb,#8ea4ec 50%,transparent);border-left:6px solid #8b3dff;border-radius:14px;padding:var(--space-4);font-weight:600}
 nav{display:flex;gap:var(--space-3);flex-wrap:wrap;margin-top:var(--space-4)}
 nav a{color:var(--on-sky);font-weight:600;display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
 a{color:inherit;text-underline-offset:3px}
