@@ -57,7 +57,7 @@ Play Console geliştirici hesabı ve mağaza sayfası "web sitesi" alanı bir ad
 Claude bu klasörü `Masaüstü\SalesCo Games\Web-Sitesi` altına yazar. El ile yapmak istersen klasörü kopyala.
 
 ## Notlar
-- Tunapop düğmesi Google Play sayfasına gider. Glasslume yayınlanınca `index.html` içindeki "Yakında" yazılarını değiştir ve Tunapop'taki gibi bir mağaza düğmesi ekle.
+- Tunapop, Peek Tuck ve Glasslume düğmeleri Google Play sayfalarına gider.
 - Tanıtım videoları `img/*-tanitim.mp4` (sessiz, kısa), kapak kareleri aynı adla `.webp`.
 - itch.io bağlantısı `vitray-test` sayfasına gider (kısıtlı/şifreli olabilir); herkese açılana kadar kaldırmayı düşün.
 - Gizlilik metni, Glasslume sürümü reklam eklenince (AdMob) güncellenmelidir.

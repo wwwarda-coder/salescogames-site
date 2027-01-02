@@ -111,6 +111,7 @@ section[id]{scroll-margin-top:84px}
 .status{display:flex;align-items:center;gap:var(--space-3);font-weight:700;margin-bottom:var(--space-3)}
 .status img{width:56px;height:56px;border-radius:14px;box-shadow:0 4px 12px rgba(34,28,78,.25)}
 .note{font-size:14px;margin:var(--space-3) 0 0;color:var(--pool-mute)}
+.band .note{color:var(--mute)}
 .pool h3,.band h3{font-size:clamp(22px,2.6vw,28px);margin-bottom:var(--space-6)}
 .balls{list-style:none;margin:0;padding:0;display:flex;align-items:flex-end;justify-content:space-between;gap:var(--space-3)}
 .balls li{text-align:center;font-weight:700;flex:0 1 auto}
